@@ -39,10 +39,8 @@
 From: 30 November 2026 - To: 07 December 2026
 
 Go                39 hrs 33 mins        ██████████▓░░░░░░░░░░░░░░   42.70 %
-Markdown          36 hrs 18 mins        █████████▓░░░░░░░░░░░░░░░   39.19 %
-Other             4 hrs 10 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.50 %
-Protocol Buffer   2 hrs 58 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
-HTTP              1 hr 41 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░░   01.83 %
+Protocol Buffer   2 hrs 58 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
+HTTP              1 hr 41 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.83 %
 ```
 
 <!--END_SECTION:waka-->
