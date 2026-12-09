@@ -31,11 +31,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 07 December 2026
+From: 01 December 2026 - To: 08 December 2026
 
-Go                39 hrs 33 mins        ██████████▓░░░░░░░░░░░░░░   42.70 %
-Protocol Buffer   2 hrs 58 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
-HTTP              1 hr 41 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.83 %
+Go                42 hrs 39 mins        ███████████▒░░░░░░░░░░░░░   45.33 %
+Protocol Buffer   1 hr 45 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.87 %
 ```
 
 <!--END_SECTION:waka-->
