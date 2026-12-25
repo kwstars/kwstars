@@ -31,11 +31,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 December 2026 - To: 23 December 2026
+From: 17 December 2026 - To: 24 December 2026
 
-HTML               10 hrs 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.56 %
-Python             9 hrs 31 mins         ███▓░░░░░░░░░░░░░░░░░░░░░   15.18 %
-Go                 3 hrs 53 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.19 %
+Python             10 hrs 46 mins        ████▒░░░░░░░░░░░░░░░░░░░░   17.92 %
+HTML               7 hrs 57 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.24 %
+XML                1 hr 11 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.99 %
 ```
 
 <!--END_SECTION:waka-->
